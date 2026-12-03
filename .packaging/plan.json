@@ -1,0 +1,65 @@
+{
+  "build_script": "vite build",
+  "gameplay_or_asset_changes": false,
+  "google_fonts_selfhost": {
+    "families": [
+      {
+        "family": "Orbitron",
+        "source": "ofl/orbitron/OFL.txt",
+        "spdx": "OFL-1.1"
+      },
+      {
+        "family": "Rajdhani",
+        "source": "ofl/rajdhani/OFL.txt",
+        "spdx": "OFL-1.1"
+      },
+      {
+        "family": "Russo One",
+        "source": "ofl/russoone/OFL.txt",
+        "spdx": "OFL-1.1"
+      }
+    ],
+    "font_files": 13,
+    "fonts_dir": ".packaging/google-fonts",
+    "google_fonts_commit": "659809eda7ec80537c26fcc286990c183a71dab0",
+    "helper": "google-fonts-selfhost.py",
+    "stylesheets": [
+      {
+        "local": ".packaging/google-fonts/294894ac83ef7399.css",
+        "sha256": "b8d96c43e644af58558caa8fb377254a29b99f9fad0f1651d7f671d446b47425",
+        "url": "https://fonts.googleapis.com/css2?family=Russo+One&family=Orbitron:wght@600;800&family=Rajdhani:wght@500;600;700&display=swap"
+      }
+    ],
+    "total_font_bytes": 346872,
+    "version": 1
+  },
+  "lockfile": "yarn.lock",
+  "mode": "native_source_build",
+  "repository": "manunamz/data-center-tycoon",
+  "schema_version": 1,
+  "source_changes": [
+    ".packaging/plan.json",
+    ".packaging/google-fonts/294894ac83ef7399.css",
+    ".packaging/google-fonts/NOTICE.md",
+    ".packaging/google-fonts/files/1cbc6be2ba82e054d1de.woff2",
+    ".packaging/google-fonts/files/371ce778881c1ecfcc73.woff2",
+    ".packaging/google-fonts/files/3b54c461b5fca9486e3e.woff2",
+    ".packaging/google-fonts/files/4a440f59a6bae9d20acc.woff2",
+    ".packaging/google-fonts/files/52d4b915ca4570d1bb21.woff2",
+    ".packaging/google-fonts/files/76a0ad038a7c790119b7.woff2",
+    ".packaging/google-fonts/files/7e301c8623e410570ff3.woff2",
+    ".packaging/google-fonts/files/87815df6c97fa292ca4a.woff2",
+    ".packaging/google-fonts/files/9b0c0773d1e31691bf92.woff2",
+    ".packaging/google-fonts/files/9c5f851a68cafc7d05cf.woff2",
+    ".packaging/google-fonts/files/ab89965d76efd23945da.woff2",
+    ".packaging/google-fonts/files/bce5ee648ea24c8689a9.woff2",
+    ".packaging/google-fonts/files/bfab120d3dd1bb84e1de.woff2",
+    ".packaging/google-fonts/licenses/Orbitron-OFL-1.1.txt",
+    ".packaging/google-fonts/licenses/Rajdhani-OFL-1.1.txt",
+    ".packaging/google-fonts/licenses/Russo-One-OFL-1.1.txt",
+    "index.html"
+  ],
+  "status": "ready",
+  "upstream_code_executed_locally": false,
+  "upstream_sha": "cd389e5c8fcd48adca62d8a7f49affd52abc8f01"
+}
